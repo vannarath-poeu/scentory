@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2023","DOM","DOM.Iterable","ESNext.Intl"],
+    "jsx": "react",
+    "allowUmdGlobalAccess": true,
+    "rootDir": ".",
+    "outDir": "build",
+    "strict": true,
+    "skipLibCheck": true,
+    "verbatimModuleSyntax": true,
+    "noEmitOnError": true
+  },
+  "include": ["web", "api", "server", "shared"]
+}

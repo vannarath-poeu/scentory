@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.env*
+!.env.example
+.data/
+.generated/
+generated_images/
+.vercel/
+.DS_Store
+*.log
+supabase/.temp/
+supabase/.branches/

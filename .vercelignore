@@ -1,0 +1,12 @@
+.data/
+.env*
+.generated/
+generated_images/
+node_modules/
+dist/
+build/
+public/samples/
+tests/
+.git/
+supabase/.temp/
+supabase/.branches/
